@@ -117,6 +117,7 @@ where other apps' menu bar icons are; nothing is stored or sent. Your settings l
 ## Build from source
 
 Requires macOS and the Xcode Command Line Tools (`xcode-select --install`). No other dependencies.
+If app doesn't want to build add permission to make-dmg.sh or build.sh +x 
 
 ```bash
 git clone https://github.com/Pref1k/WhiskerBar.git
