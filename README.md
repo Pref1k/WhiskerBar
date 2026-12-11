@@ -1,4 +1,4 @@
-# WhiskerBar 🐈‍⬛
+# WhiskerBar 🐈‍⬛✨
 
 A tiny menu bar organizer for macOS with a pixel cat. **Click the cat to hide or show the menu bar icons to its left.**
 Option-click it for a quick system stats window.
